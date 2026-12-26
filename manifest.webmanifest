@@ -1,0 +1,25 @@
+{
+  "name": "Luminé Closet · 3D VRM 换装",
+  "short_name": "Luminé换装",
+  "description": "商业二次元手游级 3D VRM 男女换装与姿态摄影衣帽间，支持离线游玩",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f9f0e9",
+  "theme_color": "#f7efe7",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
