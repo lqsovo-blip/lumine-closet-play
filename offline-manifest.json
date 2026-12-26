@@ -1,0 +1,387 @@
+{
+  "version": "v4-95-45099144-index-BM60-NW8",
+  "cdnTag": "v4-20261226-1115",
+  "totalBytes": 45099144,
+  "files": [
+    {
+      "path": "./assets/bg/bg-closet.jpg",
+      "size": 672625
+    },
+    {
+      "path": "./assets/thumbs/acc-baseball-cap.webp",
+      "size": 12654
+    },
+    {
+      "path": "./assets/thumbs/acc-beret.webp",
+      "size": 11448
+    },
+    {
+      "path": "./assets/thumbs/acc-chanel-bag.webp",
+      "size": 10718
+    },
+    {
+      "path": "./assets/thumbs/acc-jade-hairpin.webp",
+      "size": 10680
+    },
+    {
+      "path": "./assets/thumbs/acc-jk-bag.webp",
+      "size": 15562
+    },
+    {
+      "path": "./assets/thumbs/acc-leather-belt.webp",
+      "size": 11794
+    },
+    {
+      "path": "./assets/thumbs/acc-pearl-necklace.webp",
+      "size": 9704
+    },
+    {
+      "path": "./assets/thumbs/acc-round-glasses.webp",
+      "size": 10538
+    },
+    {
+      "path": "./assets/thumbs/acc-satin-bow.webp",
+      "size": 15554
+    },
+    {
+      "path": "./assets/thumbs/acc-steel-watch.webp",
+      "size": 15792
+    },
+    {
+      "path": "./assets/thumbs/acc-sunglasses.webp",
+      "size": 8008
+    },
+    {
+      "path": "./assets/thumbs/bot-f-cargo-skirt.webp",
+      "size": 10534
+    },
+    {
+      "path": "./assets/thumbs/bot-f-flare-pants.webp",
+      "size": 7118
+    },
+    {
+      "path": "./assets/thumbs/bot-f-grey-pleat.webp",
+      "size": 15396
+    },
+    {
+      "path": "./assets/thumbs/bot-f-jk-skirt.webp",
+      "size": 17396
+    },
+    {
+      "path": "./assets/thumbs/bot-f-mamian.webp",
+      "size": 12736
+    },
+    {
+      "path": "./assets/thumbs/bot-f-tweed-skirt.webp",
+      "size": 12142
+    },
+    {
+      "path": "./assets/thumbs/bot-f-washed-jeans.webp",
+      "size": 9248
+    },
+    {
+      "path": "./assets/thumbs/bot-m-cargo-shorts.webp",
+      "size": 6372
+    },
+    {
+      "path": "./assets/thumbs/bot-m-chino.webp",
+      "size": 7712
+    },
+    {
+      "path": "./assets/thumbs/bot-m-double-knee.webp",
+      "size": 8818
+    },
+    {
+      "path": "./assets/thumbs/bot-m-raw-denim.webp",
+      "size": 10822
+    },
+    {
+      "path": "./assets/thumbs/bot-m-slacks.webp",
+      "size": 10130
+    },
+    {
+      "path": "./assets/thumbs/dress-f-champagne.webp",
+      "size": 9552
+    },
+    {
+      "path": "./assets/thumbs/dress-f-qipao.webp",
+      "size": 9698
+    },
+    {
+      "path": "./assets/thumbs/dress-f-tea.webp",
+      "size": 9316
+    },
+    {
+      "path": "./assets/thumbs/dress-f-velvet.webp",
+      "size": 8446
+    },
+    {
+      "path": "./assets/thumbs/f-under-home.webp",
+      "size": 14850
+    },
+    {
+      "path": "./assets/thumbs/f-under-lace.webp",
+      "size": 11768
+    },
+    {
+      "path": "./assets/thumbs/f-under-silk.webp",
+      "size": 9362
+    },
+    {
+      "path": "./assets/thumbs/f-under-sport.webp",
+      "size": 7018
+    },
+    {
+      "path": "./assets/thumbs/f-under-white.webp",
+      "size": 13834
+    },
+    {
+      "path": "./assets/thumbs/m-under-sport.webp",
+      "size": 7870
+    },
+    {
+      "path": "./assets/thumbs/m-under-stripe.webp",
+      "size": 7780
+    },
+    {
+      "path": "./assets/thumbs/m-under-white.webp",
+      "size": 11934
+    },
+    {
+      "path": "./assets/thumbs/pose-chin.webp",
+      "size": 11888
+    },
+    {
+      "path": "./assets/thumbs/pose-gun.webp",
+      "size": 12582
+    },
+    {
+      "path": "./assets/thumbs/pose-heart.webp",
+      "size": 11064
+    },
+    {
+      "path": "./assets/thumbs/pose-peace.webp",
+      "size": 12962
+    },
+    {
+      "path": "./assets/thumbs/pose-wave.webp",
+      "size": 17582
+    },
+    {
+      "path": "./assets/thumbs/shoe-f-embroidered.webp",
+      "size": 14062
+    },
+    {
+      "path": "./assets/thumbs/shoe-f-heels.webp",
+      "size": 14442
+    },
+    {
+      "path": "./assets/thumbs/shoe-f-knee-boots.webp",
+      "size": 13932
+    },
+    {
+      "path": "./assets/thumbs/shoe-f-martens.webp",
+      "size": 15290
+    },
+    {
+      "path": "./assets/thumbs/shoe-f-maryjane.webp",
+      "size": 14060
+    },
+    {
+      "path": "./assets/thumbs/shoe-f-sneaker.webp",
+      "size": 15788
+    },
+    {
+      "path": "./assets/thumbs/shoe-m-chelsea.webp",
+      "size": 13512
+    },
+    {
+      "path": "./assets/thumbs/shoe-m-gat.webp",
+      "size": 13798
+    },
+    {
+      "path": "./assets/thumbs/shoe-m-loafer.webp",
+      "size": 12826
+    },
+    {
+      "path": "./assets/thumbs/shoe-m-runner.webp",
+      "size": 15910
+    },
+    {
+      "path": "./assets/thumbs/sock-15d-black.webp",
+      "size": 10370
+    },
+    {
+      "path": "./assets/thumbs/sock-40d-velvet.webp",
+      "size": 10254
+    },
+    {
+      "path": "./assets/thumbs/sock-5d-nude.webp",
+      "size": 9538
+    },
+    {
+      "path": "./assets/thumbs/sock-80d-white.webp",
+      "size": 8842
+    },
+    {
+      "path": "./assets/thumbs/sock-fishnet.webp",
+      "size": 13892
+    },
+    {
+      "path": "./assets/thumbs/sock-lace-thigh.webp",
+      "size": 11730
+    },
+    {
+      "path": "./assets/thumbs/sock-lolita-ruffle.webp",
+      "size": 15358
+    },
+    {
+      "path": "./assets/thumbs/sock-m-rib.webp",
+      "size": 15484
+    },
+    {
+      "path": "./assets/thumbs/sock-stripe-crew.webp",
+      "size": 16566
+    },
+    {
+      "path": "./assets/thumbs/sock-white-overknee.webp",
+      "size": 9410
+    },
+    {
+      "path": "./assets/thumbs/top-f-biker.webp",
+      "size": 12968
+    },
+    {
+      "path": "./assets/thumbs/top-f-blazer.webp",
+      "size": 17002
+    },
+    {
+      "path": "./assets/thumbs/top-f-cable-cardigan.webp",
+      "size": 19550
+    },
+    {
+      "path": "./assets/thumbs/top-f-cashmere.webp",
+      "size": 14072
+    },
+    {
+      "path": "./assets/thumbs/top-f-hoodie.webp",
+      "size": 14302
+    },
+    {
+      "path": "./assets/thumbs/top-f-jk-shirt.webp",
+      "size": 17096
+    },
+    {
+      "path": "./assets/thumbs/top-f-puff-blouse.webp",
+      "size": 15510
+    },
+    {
+      "path": "./assets/thumbs/top-f-qingci.webp",
+      "size": 14040
+    },
+    {
+      "path": "./assets/thumbs/top-f-tweed.webp",
+      "size": 16662
+    },
+    {
+      "path": "./assets/thumbs/top-f-y2k-knit.webp",
+      "size": 18158
+    },
+    {
+      "path": "./assets/thumbs/top-m-a2.webp",
+      "size": 15794
+    },
+    {
+      "path": "./assets/thumbs/top-m-cityboy.webp",
+      "size": 15106
+    },
+    {
+      "path": "./assets/thumbs/top-m-denim-jacket.webp",
+      "size": 16110
+    },
+    {
+      "path": "./assets/thumbs/top-m-dk-cardigan.webp",
+      "size": 15206
+    },
+    {
+      "path": "./assets/thumbs/top-m-heavy-tee.webp",
+      "size": 13154
+    },
+    {
+      "path": "./assets/thumbs/top-m-oxford.webp",
+      "size": 12342
+    },
+    {
+      "path": "./assets/thumbs/top-m-tang.webp",
+      "size": 13578
+    },
+    {
+      "path": "./assets/thumbs/top-m-vest-layer.webp",
+      "size": 14688
+    },
+    {
+      "path": "./assets/meshes/shoes/designershoes.vrm",
+      "size": 1278048
+    },
+    {
+      "path": "./assets/meshes/shoes/dressboots.vrm",
+      "size": 714124
+    },
+    {
+      "path": "./assets/meshes/shoes/shortboots.vrm",
+      "size": 862760
+    },
+    {
+      "path": "./assets/meshes/shoes/sneakers.vrm",
+      "size": 1994516
+    },
+    {
+      "path": "./assets/meshes/shoes/tallboots.vrm",
+      "size": 1184752
+    },
+    {
+      "path": "./assets/meshes/shoes/tennisshoes.vrm",
+      "size": 1395996
+    },
+    {
+      "path": "./assets/meshes/shoes/thinshoe.vrm",
+      "size": 667580
+    },
+    {
+      "path": "./assets/models/female_vroid.vrm",
+      "size": 15096320
+    },
+    {
+      "path": "./assets/models/male_vroid.vrm",
+      "size": 18481892
+    },
+    {
+      "path": "./assets/index-3ENxMnl8.css",
+      "size": 44589
+    },
+    {
+      "path": "./assets/index-BM60-NW8.js",
+      "size": 1299220
+    },
+    {
+      "path": "./icons/apple-touch-icon.png",
+      "size": 51388
+    },
+    {
+      "path": "./icons/icon-192.png",
+      "size": 57711
+    },
+    {
+      "path": "./icons/icon-512.png",
+      "size": 307062
+    },
+    {
+      "path": "./index.html",
+      "size": 1144
+    },
+    {
+      "path": "./manifest.webmanifest",
+      "size": 633
+    }
+  ]
+}
